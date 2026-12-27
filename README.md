@@ -24,7 +24,7 @@
 
 ## Figures
 ![Simulink Model](figures/simulink_schema.png)
-![Bayesian Diagnosis Results](figures/bayes_results_bar.png)
+![Bayesian Diagnosis Results](figures/bayes_results_bar.jpg)
 
 ## Author
 - **MOUETSI Mounder Houssem Eddine**
